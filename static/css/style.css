@@ -127,7 +127,7 @@ footer {
 /*logo*/
 .logo {
     background-image: url('/static/imagenes/logo_nuevo_anto.jpeg');   /* logo con fondo blanco, va con el header blanco */
-    background-size: 130%;
+    background-size: 100%;   /* tamano real: con 130% el circulo cortaba las puntas del texto */
     background-position: center;
     background-repeat: no-repeat;
     background-color: var(--color-fondo-logo);
