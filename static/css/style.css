@@ -8,14 +8,17 @@
     box-sizing: border-box;
 }
 :root {
-    --color-header-fondo: #171412;   /* Espresso muy oscuro */
-    --color-principal: #3B2B23;      /* Chocolate — títulos y textos destacados */
-    --color-acento: #8C7A67;         /* Taupe cálido — detalles/acentos */
-    --color-fondo: #F2EAE1;          /* Beige arena muy claro — fondo de secciones */
-    --color-fondo-logo: #F7F2EB;     /* Marfil — fondo del logo */
-    --color-claro: #C5B5A5;          /* Beige/taupe — subrayados y detalles */
-    --color-texto: #3B2B23;
-    --color-header-texto: #F7F2EB;
+    /* PALETA "BLANCO + VERDE SALVIA" — se prueba en la rama colores-lima */
+    --color-header-fondo: #FFFFFF;   /* Header blanco, sin bloque oscuro */
+    --color-header-texto: #171412;   /* Texto del header casi negro (el logo es negro) */
+    --color-principal: #3A5A4E;      /* Salvia oscuro — títulos, links y botones del admin */
+    --color-acento: #4A6B5F;         /* Salvia medio — hover y textos chicos (se lee bien sobre blanco) */
+    --color-fondo: #F4F7F5;          /* Blanco apenas verdoso — fondo de secciones */
+    --color-fondo-logo: #FFFFFF;     /* Fondo del logo, igual al header */
+    --color-claro: #C8DAD2;          /* Salvia suave — bordes, subrayados y footer */
+    --color-texto: #1F2B26;          /* Texto general */
+    --color-boton: #6B9080;          /* NUEVO: verde salvia elegido por Anto para los botones */
+    --color-boton-texto: #0F1A15;    /* NUEVO: texto oscuro (se lee mejor que el blanco sobre este verde) */
     --fuente-titulos: 'Cormorant Garamond', Georgia, serif;
     --radio-boton: 8px;
     --sombra-tarjeta: 0 3px 10px rgba(0, 0, 0, 0.08);
@@ -123,7 +126,7 @@ footer {
 
 /*logo*/
 .logo {
-    background-image: url('/static/imagenes/logo_nuevo.jpeg');
+    background-image: url('/static/imagenes/logo_nuevo_anto.jpeg');   /* logo con fondo blanco, va con el header blanco */
     background-size: 130%;
     background-position: center;
     background-repeat: no-repeat;
@@ -227,8 +230,8 @@ footer {
   display: inline-block;
   margin-top: 8px;
   padding: 10px 16px;
-  background-color: var(--color-principal);
-  color: #fff;
+  background-color: var(--color-boton);
+  color: var(--color-boton-texto);
   border: none;
   border-radius: var(--radio-boton);
   font-weight: 600;
@@ -247,8 +250,8 @@ footer {
   position: fixed;
   bottom: 20px;
   right: 20px;
-  background-color: var(--color-principal);
-  color: #fff;
+  background-color: var(--color-boton);
+  color: var(--color-boton-texto);
   border: none;
   border-radius: 50%;
   width: 60px;
@@ -1091,8 +1094,8 @@ a:hover {
   position: absolute;
   top: 15px;
   left: 20px;
-  background-color: var(--color-fondo-logo);
-  color: var(--color-header-fondo);
+  background-color: var(--color-claro);   /* antes: blanco sobre header blanco = invisible */
+  color: var(--color-header-texto);
   border: none;
   border-radius: 50%;
   width: 44px;
